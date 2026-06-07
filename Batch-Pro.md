@@ -16,10 +16,15 @@ Add your `.mkv` files (buttons, folder, or drag & drop).
 
 ### ② Renommage Auto / Auto-Rename
 - Choisissez la **langue** et l'**API** (`Auto` / `TVDB` / `TMDB` / `TVmaze`).
+- **Mode** (`Auto` / `Série` / `Film`) — force le type de contenu si la détection automatique se trompe (ex. `Show.E01.720p` sans `S01`).
+- **Ordre TVDB** (`Auto` / `Absolute` / `Default/Official` / `DVD` / `Spéciaux`) — choisir l'ordering TVDB pour les séries ; `Auto` essaie tous les ordres automatiquement (recommandé pour les anime à numérotation absolue).
 - Cliquez **🔍 Rechercher les noms** → le tableau propose un nouveau nom (double-clic pour éditer).
 - La colonne **Statut** indique la source utilisée (ex. `✓ TVDB`).
 - **Format série / Series:** `Titre - S01E07 - Nom épisode.mkv`
 - **Format film / Movie:** `Titre (2025) 1080p x265 Dolby Vision.mkv` (résolution/codec/HDR auto)
+
+> 💡 **Anime** : si les épisodes sont numérotés en absolu sur TVDB (ex. One Piece, Bleach), sélectionnez `Absolute` pour récupérer le bon titre d'épisode directement.
+> 💡 **Specials** : utilisez `Spéciaux` pour récupérer les épisodes de la saison 0 (OAV, specials).
 
 **🎨 Bouton Illus./Desc.** — ouvre le **picker** : pour chaque champ (illustration, description courte, synopsis long, cast, **réalisateur/producteur/studio**, genres) vous choisissez la source (TVDB / TMDB / TVmaze) indépendamment. Cochez *Appliquer à tous* pour utiliser les mêmes **sources** sur tous les fichiers (le contenu reste propre à chaque épisode).
 
